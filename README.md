@@ -1,6 +1,3 @@
-Dưới đây là toàn bộ nội dung file **`README.md`** đã được bọc gọn trong khối code block để bạn bấm nút **Copy** một lần là xong, đồng thời giữ nguyên cả 2 file `03_model_gold.sql` và `model_gold.sql` theo đúng cấu trúc thư mục thực tế của bạn:
-
-```markdown
 # End-to-End Retail Analytics Pipeline (Snowflake + Python + Power BI)
 
 An end-to-end Data Engineering and Business Intelligence solution built on **Snowflake** using the **Medallion Architecture (`BRONZE` → `SILVER` → `GOLD`)**, automated **Python** ingestion, **Star Schema** dimensional modeling, and interactive **Power BI** reporting with built-in **Data Reconciliation**.
@@ -139,5 +136,3 @@ documentation for Gold layer
 ### Step 4: Refresh Power BI Report
 1. Open `powerbi/Retail_Analytics_Dashboard.pbix` in Power BI Desktop.
 2. Click **Home → Refresh**, enter your Snowflake credentials when prompted, and verify that all visuals and reconciliation metrics update cleanly.
-
-```
